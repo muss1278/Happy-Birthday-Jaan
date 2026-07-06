@@ -1,0 +1,116 @@
+<!DOCTYPE html><head>
+<title>Our Love Story ❤️</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<html>
+<head>
+    <title>Our Love Story ❤️</title>
+</head>
+
+<body>
+
+<div class="hero">
+
+    <div class="stars"></div>
+
+    <div id="sparkles"></div>
+    
+    <div id="hearts"></div>
+
+    <div class="cursor-glow"></div>
+
+    <div class="water-reflection"></div>
+    
+    <h1>Our Love Story</h1>
+
+    <p>Every memory with you has become my favorite chapter.</p>
+
+    <div class="divider">
+    <span>♡</span>
+</div>
+
+    <button>Begin Our Story </button>
+
+</di0v>
+
+<div class="password-screen">
+
+    <div class="hearts"></div>
+    <div class="sparkles"></div>    
+
+    <div class="password-box">
+
+        <div class="lock">🔒</div>
+
+        <h2>Only My Jaan Can Unlock ❤️</h2>
+
+        <p>Enter the secret password to unlock our story.</p>
+
+        <input
+            type="password"
+            id="password"
+            placeholder="Password">
+
+        <button id="unlockBtn">Unlock ❤️</button>
+
+        <p id="error-message"></p>
+
+    </div>
+
+    <section class="letter-section">
+
+        <div class="hearts"></div>
+
+        <div class="sparkles"></div>
+
+   </div>
+
+    <div class="letter">
+
+        <h2>Dear Jaan, ❤️</h2>
+
+        <p id="letterText">
+            Happy Birthday Baby 
+            Since you're growing up and having much more responsibilities in your shoulder I want to tell you i'm always on your side no matter what!! 
+            May Allah give you much more strength to bear these responsibilities and you become stable and successful more earlier than you think & plan, Insha'Allah. just remember one thing if you see no one stands with you just look behind you will always find me on your side, your decision & in your life.
+        <p id="letterText">
+            From the moment you came into my life,
+            everything became a little brighter.
+        <p id="letterText">
+            I know we used to fight alot and i'm sure we will fight more in future but the truth is i really like these small fight between us but not the big one (hehheh) don't fight with me too much I'm sensitive I'll start crying (hehehe) i don't want to live without you even its for 1 day!
+            But yeah, i want that we never leave each others sides no matter what!! 
+            I have lots of things to say but, i have no words to explain my feelings.
+        <p id="letterText">
+            I'm always here for you my baby you can come to me whenever you want or call me whenever you need me baby I promise you I will always try to understand you and your feelings.
+        <p id="letterText">
+            I'm so happy to have you in my life, and thank you for your commitment and love I will love to live with you whole life and want to be only your.
+        <p id="letterText">
+            Enjoy your day my baby
+    
+        <p id="letterText">
+            I LOVE YOU SOO MUCH!!
+
+           <p class="signature">
+    Forever Yours,<br>
+    Strawberry ❤️
+</p>
+    
+
+    </div>
+
+</section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
