@@ -598,12 +598,12 @@ animation-delay:2s;
 
     -webkit-overflow-scrolling:touch;
 
-    padding-bottom:50px;
+    padding-bottom:20px;
 
     width: 900px;
     max-width: 92%;
 
-    padding:45px 35px;
+    padding:30px 20px;
 
     position: relative;
 
@@ -692,7 +692,7 @@ animation-delay:2s;
     transform:none;
 }.letter-signature{
     width:100%;
-    margin-top:35px;
+    margin-top:10px;
 
     text-align:right;
 
@@ -1375,8 +1375,8 @@ animation-delay:2s;
 }.memory-button-container{
     text-align:center;
 
-    margin-top:30px;
-    padding-bottom:25px;
+    margin-top:5px;
+    padding-bottom:10px;
 }
 
 #openMemories{
