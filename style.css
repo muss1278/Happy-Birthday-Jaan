@@ -593,11 +593,17 @@ animation-delay:2s;
     background:#080808;
 
     z-index:1000;
-}.letter{
+}
+.letter{
+
+    -webkit-overflow-scrolling:touch;
+
+    padding-bottom:50px;
+
     width: 900px;
     max-width: 92%;
 
-    padding: 70px 90px;
+    padding:45px 35px;
 
     position: relative;
 
@@ -686,7 +692,7 @@ animation-delay:2s;
     transform:none;
 }.letter-signature{
     width:100%;
-    margin-top:70px;
+    margin-top:35px;
 
     text-align:right;
 
@@ -1367,11 +1373,10 @@ animation-delay:2s;
 
     transition:opacity .8s;
 }.memory-button-container{
-
     text-align:center;
 
-    margin-top:80px;
-
+    margin-top:30px;
+    padding-bottom:25px;
 }
 
 #openMemories{
@@ -3401,6 +3406,56 @@ animation-delay:2s;
     #finishStory{
         padding:16px 40px;
         font-size:16px;
+    }
+
+}
+@media (max-width:768px){
+
+    .letter{
+        padding:40px 25px;
+    }
+
+    .memory-button-container{
+        margin-top:40px;
+        margin-bottom:40px;
+    }
+
+}@media (max-width: 768px){
+
+    .letter-section{
+        padding:50px 20px 60px;
+    }
+
+    .letter{
+        padding:45px 25px;
+    }
+
+    .memory-button-container{
+        margin-top:35px;
+        margin-bottom:30px;
+    }
+
+}@media (max-width:768px){
+
+    .signature{
+        margin-top:25px;
+    }
+
+    .memory-button-container{
+        margin-top:20px;
+        margin-bottom:20px;
+    }
+
+
+
+}@supports (padding: max(0px)) {
+
+    .letter-section{
+        padding-bottom:max(40px, env(safe-area-inset-bottom));
+    }
+
+    .memory-button-container{
+        padding-bottom:max(20px, env(safe-area-inset-bottom));
     }
 
 }
